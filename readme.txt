@@ -333,6 +333,10 @@ Contact me at http://twitter.com/crayonsyntax or crayon.syntax@gmail.com.
 
 == Changelog ==
 
+= 2.9.5 =
+* FIXED
+    * Fixed Cross Site Scripting (XSS) vulnerability
+
 = 2.9.4 =
 * FIXED
     * Dialog box didn't show up on the second call.
